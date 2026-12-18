@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noray Partners</title>
+<meta name="claude:search" content="The website for a Denver business consulting firm covering strategic partnerships, account management, go-to-market advisory, and creative and design services. A dark hero with a slow-moving red and blue gradient and floating dashboard-style cards, then service cards, a four-step approach, the story behind the name and a contact call to action. It reads like a modern Stripe-style company homepage.">
+<meta name="description" content="Noray Partners is a Denver consulting firm for strategic partnerships, account management, go-to-market advisory, and creative and design services.">
+<meta property="og:title" content="Noray Partners">
+<meta property="og:description" content="Denver consulting for strategic partnerships, account management, go-to-market and creative.">
+<meta property="og:image" content="assets/favicon-512.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--granite:#2a2d31;--night:#141619;--red:#b5462b;--coral:#e0694a;--sky:#4f86c6;--ice:#9cc3ef;--ink:#16181b;--muted:#5b6168;--line:#e6e8eb;--soft:#f6f7f9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;line-height:1.05;margin:0;letter-spacing:-.025em}
+h2{font-size:clamp(34px,4.4vw,56px)}
+h3{font-size:21px;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(64px,9vw,128px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.lead{font-size:clamp(18px,1.6vw,20px);color:var(--muted);max-width:56ch;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:99px;background:#fff;color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;transition:transform .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+.btn svg{width:16px;height:16px}
+a:focus-visible{outline:3px solid var(--ice);outline-offset:3px;border-radius:8px}
+
+nav{position:absolute;inset:0 0 auto;z-index:5;padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:80px}
+nav img{height:30px;width:auto;display:block}
+nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{display:block;padding:10px 14px;text-decoration:none;font-weight:500;font-size:15px;color:rgba(255,255,255,.85);border-radius:99px}
+nav ul a:hover{color:#fff;background:rgba(255,255,255,.08)}
+nav .btn{min-height:40px;padding:0 18px;font-size:15px}
+
+.hero{position:relative;background:var(--night);color:#fff;overflow:hidden;padding:clamp(130px,14vw,180px) max(5vw,16px) clamp(110px,12vw,170px);clip-path:polygon(0 0,100% 0,100% 88%,0 100%)}
+.glow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.glow i{position:absolute;border-radius:50%;will-change:transform}
+.glow i:nth-child(1){width:70vw;height:70vw;left:30%;top:-35%;background:radial-gradient(closest-side,rgba(181,70,43,.85),rgba(181,70,43,0));animation:d1 22s ease-in-out infinite alternate}
+.glow i:nth-child(2){width:60vw;height:60vw;left:55%;top:10%;background:radial-gradient(closest-side,rgba(79,134,198,.9),rgba(79,134,198,0));animation:d2 26s ease-in-out infinite alternate}
+.glow i:nth-child(3){width:45vw;height:45vw;left:5%;top:45%;background:radial-gradient(closest-side,rgba(79,134,198,.35),rgba(79,134,198,0));animation:d1 30s ease-in-out infinite alternate-reverse}
+.glow i:nth-child(4){width:40vw;height:40vw;left:70%;top:-20%;background:radial-gradient(closest-side,rgba(224,105,74,.55),rgba(224,105,74,0));animation:d2 18s ease-in-out infinite alternate-reverse}
+@keyframes d1{to{transform:translate(-8vw,6vw) scale(1.1)}}
+@keyframes d2{to{transform:translate(6vw,-5vw) scale(.92)}}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:99px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);font-size:14px;color:rgba(255,255,255,.85);margin-bottom:26px}
+.pill b{flex:none;background:#fff;color:var(--ink);border-radius:99px;padding:3px 10px;font-weight:600;font-size:13px}
+.hero h1{font-size:clamp(44px,6.2vw,80px);letter-spacing:-.035em}
+.hero .lead{color:rgba(255,255,255,.75)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+
+.stack{position:relative;height:clamp(430px,40vw,500px)}
+.ui{position:absolute;background:rgba(255,255,255,.97);color:var(--ink);border-radius:16px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.3);padding:18px;font-size:14px}
+.ui h4{margin:0 0 12px;font:600 14px Inter,sans-serif;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ui h4 span{font-weight:500;color:var(--muted);font-size:13px}
+.u1{left:0;top:0;width:min(330px,78%)}
+.u2{right:0;top:34%;width:min(290px,68%)}
+.u3{left:0;bottom:0;width:min(250px,60%)}
+.row{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.row .dot{width:28px;height:28px;border-radius:8px;flex:none}
+.row div{flex:1}
+.row small{display:block;color:var(--muted);font-size:13px;line-height:1.3}
+.chip{font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.c-live{background:#e7f0fa;color:#2c5f99}.c-talk{background:#fbebe6;color:#8f3520}.c-new{background:#eeeff1;color:#454a50}
+.bars{display:flex;align-items:end;gap:6px;height:84px;margin:6px 0 10px}
+.bars span{flex:1;border-radius:5px 5px 2px 2px;background:var(--ice)}
+.bars span:last-child,.bars span:nth-last-child(2){background:var(--sky)}
+.meta{display:flex;justify-content:space-between;align-items:baseline;color:var(--muted);font-size:13px;gap:8px}
+.meta b{color:var(--ink);font-size:17px;font-family:"Inter Tight",sans-serif}
+.check{display:flex;gap:10px;align-items:center;padding:5px 0}
+.check i{width:18px;height:18px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1.5px #c9cdd2;position:relative}
+.check i.on{background:var(--red);box-shadow:none}
+.check i.on::after{content:"";position:absolute;left:6px;top:3px;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.check s{text-decoration:none;color:var(--muted)}
+.note{position:absolute;right:0;bottom:-34px;font-size:13px;color:rgba(255,255,255,.5)}
+
+.statement p{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:clamp(28px,3.6vw,46px);line-height:1.15;letter-spacing:-.025em;max-width:26ch}
+.statement p span{color:#8f969e}
+
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:56px}
+.svc article{position:relative;border-radius:22px;padding:clamp(26px,3vw,40px);background:var(--soft);overflow:hidden;display:flex;flex-direction:column;gap:14px;min-height:300px}
+.svc article::before{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(closest-side,var(--g),transparent);opacity:.28}
+.svc .ic{width:44px;height:44px;position:relative}
+.svc h3{font-size:clamp(24px,2.4vw,30px);position:relative}
+.svc p{color:var(--muted);max-width:46ch;position:relative}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px;position:relative}
+.tags span{font-size:14px;padding:6px 12px;border-radius:99px;background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+
+.approach{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:56px}
+.steps div{background:#fff;border-radius:20px;padding:28px 24px}
+.steps b{display:block;font-size:13px;font-weight:600;color:var(--red);margin-bottom:40px}
+.steps h3{font-size:24px}
+.steps p{color:var(--muted);font-size:16px;margin-top:10px}
+
+.why{background:var(--night);color:#fff;position:relative;overflow:hidden}
+.why .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,96px);align-items:center;position:relative}
+.why p{color:rgba(255,255,255,.72);font-size:18px;margin-top:18px;max-width:54ch}
+.why svg{width:100%;max-width:380px;height:auto;display:block;margin-inline:auto}
+.why .glow i:nth-child(1){left:45%;top:-30%;animation:none;opacity:.45}
+
+.cta-band{padding:clamp(64px,9vw,128px) max(5vw,16px)}
+.cta-card{position:relative;overflow:hidden;border-radius:28px;background:var(--granite);color:#fff;padding:clamp(40px,7vw,96px) clamp(24px,6vw,80px);max-width:1200px;margin:0 auto}
+.cta-card .glow i:nth-child(1){left:45%;top:-70%;width:60vw;height:60vw}
+.cta-card .glow i:nth-child(2){left:-15%;top:10%;width:50vw;height:50vw;opacity:.7}
+.cta-card>*:not(.glow){position:relative}
+.cta-card h2{max-width:16ch}
+.cta-card p{color:rgba(255,255,255,.78);margin-top:18px;max-width:50ch;font-size:18px}
+.cta-card .cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:32px;align-items:center}
+.cta-card .mail{color:rgba(255,255,255,.85);font-size:15px}
+
+footer{padding:0 max(5vw,16px) 40px;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:28px}
+footer img{height:28px;width:auto;display:block}
+
+@media(max-width:960px){.hero .wrap,.why .wrap{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}nav ul{display:none}.stack{max-width:520px;width:100%}}
+@media(max-width:640px){.svc,.steps{grid-template-columns:1fr}.hero{clip-path:polygon(0 0,100% 0,100% 96%,0 100%)}.stack{height:auto;display:grid;gap:12px}.ui{position:static;width:100%!important}.u3{display:none}.note{position:static;text-align:right}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.glow i{animation:none!important}.btn{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="#top" aria-label="Noray Partners home"><img src="assets/noray-logo-reversed.svg" alt="Noray Partners" width="150" height="30"></a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#approach">Approach</a></li><li><a href="#why">Why Noray</a></li></ul>
+  <a class="btn" href="#contact">Get in touch</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="glow" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="grid" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="pill"><b>Denver</b> Partnerships, accounts, go-to-market and creative</div>
+      <h1>The right partners, connected and built to last.</h1>
+      <p class="lead">Noray Partners helps growing companies find the right partners, grow the accounts they already have, and go to market with work that looks as good as it performs.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Start a conversation <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="btn ghost" href="#services">See what we do</a>
+      </div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      <div class="ui u1"><h4>Partner pipeline <span>This quarter</span></h4><div id="pipe"></div></div>
+      <div class="ui u2"><h4>Key account growth <span>Last 6 months</span></h4><div class="bars" id="bars"></div><div class="meta"><span>Expansion revenue</span><b>Trending up</b></div></div>
+      <div class="ui u3"><h4>Launch plan <span>3 of 5 done</span></h4><div id="plan"></div></div>
+      <span class="note">Illustrative examples</span>
+    </div>
+  </div>
+</header>
+
+<section class="statement band"><div class="wrap">
+  <p>Strategy, relationships and creative under one roof. <span>So the partners you sign, the accounts you grow and the story you tell all point the same way.</span></p>
+</div></section>
+
+<section class="band" id="services" style="padding-top:0"><div class="wrap">
+  <h2>What we do</h2>
+  <p class="lead">Four practices that work on their own or together. Bring us in for one, or let us run the whole play.</p>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<section class="approach band" id="approach"><div class="wrap">
+  <h2>How we work</h2>
+  <p class="lead">Every engagement is different, but the rhythm stays the same. We learn your business first, then leave your team with something it can keep running.</p>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="why band" id="why">
+  <div class="glow" aria-hidden="true"><i></i></div>
+  <div class="wrap">
+    <div>
+      <h2>Why Noray</h2>
+      <p>A noray is the sturdy post on a dock that ships tie up to. It is the fixed point that keeps a connection steady when the water moves.</p>
+      <p>That is the role we play for our clients. We bring the right partners together and keep those relationships strong. Our mark tells the same story: two partners, joined by the common ground between them.</p>
+    </div>
+    <svg viewBox="4 4 92 92" role="img" aria-label="Noray Partners mark"><polygon fill="#b5462b" points="12,19.77 34,50.73 34,88 12,88"/><polygon fill="#4f86c6" points="66,12 88,12 88,80.23 66,49.27"/><polygon fill="#ffffff" points="12,12 34,12 88,88 66,88"/></svg>
+  </div>
+</section>
+
+<section class="cta-band" id="contact">
+  <div class="cta-card">
+    <div class="glow" aria-hidden="true"><i></i><i></i></div>
+    <h2>Let's talk about what you're building.</h2>
+    <p>Tell us where you're headed and what's in the way. We'll set up a short call to see if we're a good fit, with no pressure either way.</p>
+    <div class="cta">
+      <a class="btn" href="mailto:hello@noraypartners.com">Email us <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <span class="mail">hello@noraypartners.com</span>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <img src="assets/noray-logo-color.svg" alt="Noray Partners" width="140" height="28">
+  <span>Denver, Colorado</span>
+  <span>&copy; <span id="yr">2026</span> Noray Partners</span>
+</div></footer>
+
+<script>
+{
+const red='#b5462b',sky='#4f86c6',gr='#2a2d31';
+document.getElementById('pipe').innerHTML=[
+ ['Integration partner','Software, co-sell','c-live','Live',sky],
+ ['Regional distributor','Mountain West','c-talk','In talks',red],
+ ['Agency referral partner','Services','c-new','Shortlist',gr]
+].map(r=>`<div class="row"><span class="dot" style="background:${r[4]}"></span><div>${r[0]}<small>${r[1]}</small></div><span class="chip ${r[2]}">${r[3]}</span></div>`).join('');
+document.getElementById('bars').innerHTML=[38,46,44,58,70,88].map(h=>`<span style="height:${h}%"></span>`).join('');
+document.getElementById('plan').innerHTML=[['Positioning and messaging',1],['Pricing and packaging',1],['Sales deck and one-pager',1],['Partner launch kit',0],['Launch event',0]]
+ .map(c=>`<div class="check"><i class="${c[1]?'on':''}"></i>${c[1]?`<s>${c[0]}</s>`:c[0]}</div>`).join('');
+const ic={
+ p:`<svg class="ic" viewBox="0 0 44 44"><rect x="2" y="6" width="11" height="32" rx="2" fill="${red}"/><rect x="31" y="6" width="11" height="32" rx="2" fill="${sky}"/><path d="M13 14 L31 30" stroke="${gr}" stroke-width="5"/></svg>`,
+ a:`<svg class="ic" viewBox="0 0 44 44"><circle cx="22" cy="22" r="17" fill="none" stroke="#d6dbe1" stroke-width="5"/><path d="M22 5a17 17 0 0 1 17 17" fill="none" stroke="${sky}" stroke-width="5" stroke-linecap="round"/><circle cx="22" cy="22" r="5" fill="${gr}"/></svg>`,
+ g:`<svg class="ic" viewBox="0 0 44 44"><path d="M3 36 L16 20 L25 28 L40 8" fill="none" stroke="${gr}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M30 8 H40 V18" fill="none" stroke="${red}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+ c:`<svg class="ic" viewBox="0 0 44 44"><rect x="2" y="2" width="22" height="22" rx="5" fill="${sky}"/><circle cx="29" cy="29" r="13" fill="${red}"/></svg>`
+};
+const S=[
+ {i:'p',g:sky,t:'Strategic partnerships',d:'We find the companies worth partnering with, make the introductions, and shape deals that work for both sides.',l:['Partner strategy','Target lists','Outreach','Program launch']},
+ {i:'a',g:red,t:'Account management',d:'Your best growth often comes from customers you already have. We help you keep them close and grow them.',l:['Key account plans','Renewals','Expansion','Executive relationships']},
+ {i:'g',g:red,t:'Go-to-market advisory',d:'A clear plan for who you sell to, what you say and how you reach them, built alongside your team.',l:['Positioning','Messaging','Pricing input','Sales enablement']},
+ {i:'c',g:sky,t:'Creative and design',d:'Brand and marketing work that matches the strategy, so everything you put out looks and sounds like you.',l:['Brand identity','Pitch decks','Websites','Campaigns']}
+];
+document.getElementById('svc').innerHTML=S.map(s=>`<article style="--g:${s.g}">${ic[s.i]}<h3>${s.t}</h3><p>${s.d}</p><div class="tags">${s.l.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
+const T=[
+ {t:'Listen',d:'Your goals, your customers, and what has or hasn\u2019t worked so far.'},
+ {t:'Map',d:'The partners, accounts and markets that matter most, and where the gaps are.'},
+ {t:'Connect',d:'Introductions, plans and materials that move things forward.'},
+ {t:'Grow',d:'Measure what works, tune the plan, and hand your team a system it can run.'}
+];
+document.getElementById('steps').innerHTML=T.map((s,i)=>`<div><b>Step ${i+1}</b><h3>${s.t}</h3><p>${s.d}</p></div>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
